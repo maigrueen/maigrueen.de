@@ -20,80 +20,75 @@ onBeforeUnmount(() => window.removeEventListener("hashchange", aktualisieren));
 <template>
   <div>
     <header>
-      <img src="./assets/logo.png" alt="Logo green leaf in a circle" />
+      <img src="./assets/logo.png" alt="Logo: grünes Blatt in einem Kreis" />
       <ThemeToggle />
     </header>
 
     <main v-if="!recht">
       <h1>Moin!</h1>
       <p>
-        My name is Astrid, I'm living in Schleswig-Holstein in Germany and I'm working as a
-        Project, Process and Knowledge  Manager, currently with a focus on Atlassian Tools. You can find out more about me
-        below.
-        <br />
-
-        tl;dr: I make my environment a little bit better every day - and I want
-        people around me to find it easy to make their own environment a little bit
-        better every day.
+        Ich bin Astrid, lebe in Schleswig-Holstein und arbeite als Prozess- und
+        Wissensmanagerin mit Fokus auf Atlassian. Ich übersetze Ziele in klare
+        Abläufe, automatisiere, was sich wiederholt, und mache mit Kennzahlen
+        sichtbar, was wirkt. Am liebsten baue ich Systeme und Wissensbasen so,
+        dass Teams sie selbst nutzen und weiterentwickeln, und plane Schulungen
+        deshalb immer von Anfang an mit ein.
         <br />
         <br />
 
-        With my educational background - I studied natural sciences in the
-        information society - I have laid a foundation as a communicator between
-        different disciplines from the very beginning. Through my work
-        experience, I was able to develop as an empathetic mediator between
-        different stakeholders.
-        <br />
-
-        I have been able to prove my proactive and structured way of
-        working in several projects since 2009. My greatest strength is
-        organisation: Getting a quick grip on what needs to be done, interfacing
-        between different stakeholders to achieve an aligned outcome, and
-        documenting and reporting results: be it within the team, with clients
-        and service providers, or even across disciplines, from creation to
-        controlling. Of course, I am also used to having several projects on the
-        table at the same time.
-        <br />
-
-        Because I always have holistic improvement in mind, I have had the
-        opportunity to prove myself in organisational development in recent
-        years. At my former employers, I was able to initiate and accompany both
-        recognized quick wins and larger process improvements that accompanied
-        the development as an agile organisation.
-        <br />
-        <br />
-
-        I like to find individual and efficient solutions to achieve goals,
-        tailored to different target groups and strategically chosen objectives.
-        Of course, I also fall back on well-known and proven methods and do not
-        reinvent the wheel every time. I feel particularly comfortable in an
-        agile context. Since sustainability is important to me, I pay particular
-        attention to the communication and involvement of all stakeholders in
-        change management, for individual milestones and features as well as for
-        projects as a whole.
+        tl;dr: Ich mache meine Umgebung jeden Tag ein kleines bisschen besser –
+        und ich möchte, dass es den Menschen um mich herum leichtfällt, das
+        auch zu tun.
       </p>
-      <h3>Reach out</h3>
-      <a href="mailto:astrid@maigrueen.de">write me</a> or
-      <a href="https://www.linkedin.com/in/deichmann">find me on LinkedIn</a> or
-      <a href="https://github.com/maigrueen">find me on GitHub</a>
 
-      <h3>My core values</h3>
-      <p>Autonomy, transparency, learning new stuff - those are my big three. 
+      <h3>Das kann ich gut</h3>
+      <ul class="staerken">
+        <li>
+          <strong>Klarheit schaffen, wo vorher keine war:</strong> von
+          Einkaufsregeln bis zu Kennzahlen, die die Arbeit eines Teams erstmals
+          sichtbar machen
+        </li>
+        <li>
+          <strong>Menschen befähigen, Dinge selbst zu können:</strong>
+          Schulungen gehören bei mir zu jedem Projekt
+        </li>
+        <li>
+          <strong>Systeme bauen, die andere gern nutzen:</strong> Formulare,
+          Workflows und Automatisierungen, die bis heute laufen
+        </li>
+        <li>
+          <strong>Wissen strukturieren und aktuell halten:</strong>
+          Confluence-Intranets, Informationsarchitektur, Pflegeprozesse
+        </li>
+        <li>
+          <strong>Übersetzen und moderieren:</strong> zwischen Fachbereichen, IT
+          und Management, auch remote und mit großen Gruppen
+        </li>
+      </ul>
+
+      <h3>Kontakt</h3>
+      <a href="mailto:astrid@maigrueen.de">Schreib mir</a> oder
+      <a href="https://www.linkedin.com/in/deichmann">finde mich auf LinkedIn</a> oder
+      <a href="https://github.com/maigrueen">finde mich auf GitHub</a>
+
+      <h3>Meine Grundwerte</h3>
+      <p>Autonomie, Transparenz, Neues lernen – das sind meine großen Drei.
         <br>
 
-        If you don't mind German check out this link for a fast method to find you core values: <a href="https://einguterplan.de/werte/">Werte-Onlinetest from einguterplan.de</a></p>
+        Falls du deine eigenen Werte herausfinden möchtest, findest du hier eine schnelle Methode: <a href="https://einguterplan.de/werte/">Werte-Onlinetest von einguterplan.de</a></p>
 
-      <h3>Tools I love to work with</h3>
+      <h3>Tools, mit denen ich gern arbeite</h3>
       <p>
-        Atlassian Jira, Atlassian Confluence, Atlassian Service
-        Management, Trello, Notion, Microsoft Office Excel
+        Jira, Jira Service Management, Confluence, Asana, Trello, BPMN 2.0
+        (Blueworks Live, JobRouter), Jira Automation, ScriptRunner, Claude,
+        Slack, Google Tabellen, Excel, Google Workspace
       </p>
 
-      <h3>Languages</h3>
-      <p>German (native), English (B2)</p>
-      <p>Basics in HTML, CSS, JavaScript (Vanilla, vue.js), proficient in BPMN 2.0</p>
+      <h3>Sprachen</h3>
+      <p>Deutsch (Muttersprache), Englisch (B2)</p>
+      <p>Web: HTML, CSS, JavaScript (Vanilla, Vue.js), SQL, PHP</p>
 
-      <h3>Experience</h3>
+      <h3>Werdegang</h3>
       <Timeline />
     </main>
     <main v-else>
@@ -176,6 +171,14 @@ header {
 
   margin-top: 5%;
   margin-bottom: 5%;
+}
+
+.staerken {
+  padding-left: 1.2em;
+}
+.staerken li {
+  list-style: disc outside;
+  margin-bottom: 0.6rem;
 }
 
 footer {
