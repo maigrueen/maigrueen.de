@@ -43,8 +43,18 @@
     {
       "zeit": "1937",
       "titel": "Riede (Kreis Wolfhagen)",
-      "text": "Fritz ist Lehrer in Riede und umwirbt Erna Steinmetz aus Kirchberg mit Briefen, kleinen Geschichten und Gedichten. Im Ahnenpass ist Riede als sein Wohnort eingetragen",
-      "briefe": ["1937-09", "1937-09-30", "1937-10-09-1", "1937-10-09-2", "1937-12"]
+      "text": "Fritz ist Lehrer in Riede und umwirbt Erna Steinmetz aus Kirchberg mit Briefen, kleinen Geschichten und Gedichten. Im Ahnenpass ist Riede als sein Wohnort eingetragen. Zur Dorfschule, an der er wohl unterrichtet, gehören um 1893 laut Brandkataster ein zweistöckiges Wohnhaus (11,2 x 9,1 m), ein angebauter Schulsaal (9,8 x 6,5 m) und ein kleines Stallgebäude; sie steht dort als Haus Nr. 15 ¼. Auf dem Dorfplan von 1828 liegt die Schule gleich gegenüber der Kirche; ob es noch dasselbe Haus ist, ist nicht belegt. Wie sie in den 1930er-Jahren aussieht, ist nicht bekannt, ebenso wenig, ob Fritz und Erna dort wohnen",
+      "briefe": ["1937-09", "1937-09-30", "1937-10-09-1", "1937-10-09-2", "1937-12"],
+      "bilder": [
+        {
+          "datei": "18280500-Dorfplan-Riede.jpg",
+          "text": "Riede im Mai 1828: grau die Kirche, darunter die Schule. Oben ist Westen. Quelle: Hessisches Staatsarchiv Marburg, Karten P II 8605, Blatt 8"
+        },
+        {
+          "datei": "18930209-Brandkataster-Schule-Riede.jpg",
+          "text": "Die Schule von Riede im Brandkataster, um 1893, später durchgestrichen. Quelle: Hessisches Staatsarchiv Marburg, 224 Nr. 121"
+        }
+      ]
     },
     {
       "zeit": "18. Juni 1937",
